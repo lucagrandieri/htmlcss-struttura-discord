@@ -2,8 +2,39 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
 }
 
 html {
     font-size: 10px;
 }
+
+.header-background {
+    background-color: #add8e6;
+    padding: 20px 0 20px 0;
+}
+
+.navbar-background {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #daa520;
+  width: 80%;
+  margin: 0 auto;
+  border: 2px dashed black;
+}
+
+.logo, .links, .login {
+  padding: 5px 10px 5px 10px;
+  font-size: 2rem;
+}
+
+.links {
+  border-left: 2px dashed black;
+  border-right: 2px dashed black;
+  width: 60%;
+  text-align: center;
+}
+
+
+
