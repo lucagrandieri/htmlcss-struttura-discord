@@ -36,5 +36,19 @@ html {
   text-align: center;
 }
 
+.blue-container {
+    background-color: #00008b;
+    display: flex;
+    padding: 40px 0 40px 0;
+}
+
+.pink-rectangle {
+    background-color: #ee82ee;
+    margin: 0 auto;
+    border: 2px dashed black;
+    padding: 10% 20% 10% 20%;
+    
+}
+
 
 
